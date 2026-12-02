@@ -22,17 +22,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run collect:once
+      - name: Collect viral notes
+        id: collect_notes
+        continue-on-error: true
+        run: npm run collect:once
         env:
           TIKHUB_API_KEY: ${{ secrets.TIKHUB_API_KEY }}
-      - run: npm run collect:search-demand
+      - name: Collect search demand suggestions
+        id: collect_demand
+        continue-on-error: true
+        run: npm run collect:search-demand
         env:
           TIKHUB_API_KEY: ${{ secrets.TIKHUB_API_KEY }}
+      - name: Fail if both collectors failed
+        if: steps.collect_notes.outcome == 'failure' && steps.collect_demand.outcome == 'failure'
+        run: exit 1
       - run: npm run build:pages
       - name: Save collected materials
         run: |
@@ -49,6 +60,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: 24
