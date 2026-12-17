@@ -1,6 +1,281 @@
 {
   "runs": [
     {
+      "id": "f24dbd57-692d-4e4c-a896-fefb34cc3bf7",
+      "collectedAt": "2026-12-17T03:13:50.172Z",
+      "status": "complete",
+      "groups": [
+        {
+          "keyword": "借呗",
+          "notes": [
+            {
+              "id": "6b2158ef0000000016008450",
+              "keyword": "借呗",
+              "title": "骑车摔了得动手术，上网借钱应急周转先治",
+              "body": "真没想到骑电动车摔一下，摔得挺严重，医生说要动个手术，得不少钱，可我手上活钱不多，急用钱也不想跟亲戚朋友开口，就在借呗借",
+              "fullContent": "真没想到骑电动车摔一下，摔得挺严重，医生说要动个手术，得不少钱，可我手上活钱不多，急用钱也不想跟亲戚朋友开口，就在借呗借",
+              "author": "萨摩耶耶",
+              "authorId": "6a8ad8710000000013032801",
+              "publishedAt": "2026-12-15T23:30:13.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b2158ef0000000016008450?xsec_token=YBtmQ7bXFlRzuPmM_UTz2iyT982EYXgQwYlTOAnB28Tro%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 1,
+              "engagement": 1,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b2158ef0000000016008450.jpg",
+              "xsecToken": "YBtmQ7bXFlRzuPmM_UTz2iyT982EYXgQwYlTOAnB28Tro=",
+              "editorialScore": 21
+            }
+          ],
+          "collectionErrors": [
+            "借呗: {\"code\":400,\"request_id\":\"c2ff0e9d-eb1a-4c4d-b451-cf9fbe4c362e\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:13\",\"time_stamp\":1797477133,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借呗\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "借呗 额度: {\"code\":400,\"request_id\":\"8b2d557e-d909-4597-8016-fa7f233a32fa\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:22\",\"time_stamp\":1797477142,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借呗 额度\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "借呗 使用体验: {\"code\":400,\"request_id\":\"4c386b15-1d71-43ed-95e9-a855f9b7e7e5\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:27\",\"time_stamp\":1797477147,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借呗 使用体验\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "京东金条",
+          "notes": [],
+          "collectionErrors": [
+            "京东金条 申请: {\"code\":400,\"request_id\":\"6d929da0-568e-4199-a5d2-d36e1043e319\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:40\",\"time_stamp\":1797477160,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"京东金条 申请\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "京东金条 额度: {\"code\":400,\"request_id\":\"d48aa9f6-8b02-468a-bd0a-078cf57ba8de\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:41\",\"time_stamp\":1797477161,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"京东金条 额度\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "微众银行",
+          "notes": [],
+          "collectionErrors": [
+            "微众银行: {\"code\":400,\"request_id\":\"7dceb184-d8e0-4dd7-9b8b-10b3cbda15a2\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:45\",\"time_stamp\":1797477165,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微众银行\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "微众银行 借钱: {\"code\":400,\"request_id\":\"9f366080-8187-4aa7-b23a-b33f2d4f0447\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:46\",\"time_stamp\":1797477166,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微众银行 借钱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "微粒贷 申请: {\"code\":400,\"request_id\":\"2e0bad16-7dae-4107-88ba-a53fdd299d6a\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:52\",\"time_stamp\":1797477172,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微粒贷 申请\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "微粒贷 额度: {\"code\":400,\"request_id\":\"60471871-1bb4-483c-b5ed-afe378d84138\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:56\",\"time_stamp\":1797477176,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微粒贷 额度\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "微粒贷 使用体验: {\"code\":400,\"request_id\":\"d7dea64a-2093-4349-a3d2-d1dee3e0a7a2\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:56\",\"time_stamp\":1797477176,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微粒贷 使用体验\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "借钱",
+          "notes": [
+            {
+              "id": "6b229396000000002901080d",
+              "keyword": "借钱",
+              "title": "临时被通知搬家，借钱应急周转付房租",
+              "body": "房东突然说房子打算卖了，我就重新找了个房，押一付三加上搬家费得一万多，就算加上房东退的押金还差一些，就用借呗凑上了，搬家",
+              "fullContent": "房东突然说房子打算卖了，我就重新找了个房，押一付三加上搬家费得一万多，就算加上房东退的押金还差一些，就用借呗凑上了，搬家",
+              "author": "一只小瑜🐟",
+              "authorId": "6440c20f000000001400fabf",
+              "publishedAt": "2026-12-16T23:30:11.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b229396000000002901080d?xsec_token=YBiGPQT83FVNgSYkQi_55cAq_qEm7mokJRKdx1WAFAQwU%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 1,
+              "engagement": 1,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b229396000000002901080d.jpg",
+              "xsecToken": "YBiGPQT83FVNgSYkQi_55cAq_qEm7mokJRKdx1WAFAQwU=",
+              "editorialScore": 21
+            },
+            {
+              "id": "6b22944f00000000090173b3",
+              "keyword": "借钱",
+              "title": "水管爆了淹到楼下，用借呗应急周转赔的钱",
+              "body": "之前老跟朋友说，我过日子不可能会在网上借钱，上周我家水管半夜爆了，把楼下吊顶泡坏了，连修带赔得万把块，刚好这个月开销大",
+              "fullContent": "之前老跟朋友说，我过日子不可能会在网上借钱，上周我家水管半夜爆了，把楼下吊顶泡坏了，连修带赔得万把块，刚好这个月开销大",
+              "author": "青雨",
+              "authorId": "5f8db45d000000000100b9d3",
+              "publishedAt": "2026-12-16T23:45:01.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b22944f00000000090173b3?xsec_token=YBiGPQT83FVNgSYkQi_55cAhpHNZ_A4fEqBfF83dAvy9w%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 0,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 0,
+              "engagement": 0,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b22944f00000000090173b3.jpg",
+              "xsecToken": "YBiGPQT83FVNgSYkQi_55cAhpHNZ_A4fEqBfF83dAvy9w=",
+              "editorialScore": 18
+            }
+          ],
+          "collectionErrors": [
+            "借钱: {\"code\":400,\"request_id\":\"bebd800c-02d2-46d7-bebc-98ed1a5afc41\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:12:57\",\"time_stamp\":1797477177,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借钱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "临时缺钱 怎么办: {\"code\":400,\"request_id\":\"8f4208b3-4a18-48f0-8821-c18f82069d10\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:08\",\"time_stamp\":1797477188,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"临时缺钱 怎么办\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "借钱 应急周转: {\"code\":400,\"request_id\":\"f60e10b6-d0d7-48c6-a148-f52629b06bd3\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:12\",\"time_stamp\":1797477192,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借钱 应急周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "急用钱",
+          "notes": [
+            {
+              "id": "6b1f6378000000000a03ec60",
+              "keyword": "急用钱",
+              "title": "急用钱该怎么办啊？#贷款 #急用钱 #什么都不懂",
+              "body": "急用钱该怎么办啊？#贷款  #急用钱  #什么都不懂",
+              "fullContent": "急用钱该怎么办啊？#贷款  #急用钱  #什么都不懂",
+              "author": "一哈哈",
+              "authorId": "6b17bd85000000003301bebd",
+              "publishedAt": "2026-12-14T03:33:12.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b1f6378000000000a03ec60?xsec_token=YBGlayX3rpf61KEi34GHA2xNqkywtnFRGa3_2OuRGid4s%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 7,
+              "favorites": 1,
+              "comments": 10,
+              "shares": 1,
+              "views": 0,
+              "ces": 52,
+              "engagement": 52,
+              "interactionRate": null,
+              "score": 82,
+              "cover": "/note-covers/6b1f6378000000000a03ec60.jpg",
+              "xsecToken": "YBGlayX3rpf61KEi34GHA2xNqkywtnFRGa3_2OuRGid4s=",
+              "editorialScore": 10
+            },
+            {
+              "id": "6b21f43e000000002a012c77",
+              "keyword": "急用钱",
+              "title": "急用钱啊#贷款 #急用钱 #周转",
+              "body": "急用钱啊#贷款  #急用钱  #周转",
+              "fullContent": "急用钱啊#贷款  #急用钱  #周转",
+              "author": "天涯",
+              "authorId": "6b17b5ea000000002d0087e9",
+              "publishedAt": "2026-12-16T02:15:26.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b21f43e000000002a012c77?xsec_token=YBE9VB0s1zsM9lj0leyZATT1ZPwJUePntoysnSJrFQ0zo%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 6,
+              "favorites": 0,
+              "comments": 4,
+              "shares": 0,
+              "views": 0,
+              "ces": 22,
+              "engagement": 22,
+              "interactionRate": null,
+              "score": 79,
+              "cover": "/note-covers/6b21f43e000000002a012c77.jpg",
+              "xsecToken": "YBE9VB0s1zsM9lj0leyZATT1ZPwJUePntoysnSJrFQ0zo=",
+              "editorialScore": 9
+            }
+          ],
+          "collectionErrors": [
+            "急用钱: {\"code\":400,\"request_id\":\"ffe74c89-96e5-45ff-9004-646c3112a4e3\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:16\",\"time_stamp\":1797477196,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"急用钱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "突然急用钱: {\"code\":400,\"request_id\":\"9032f7fe-fc9b-484e-91f4-5834731b7839\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:22\",\"time_stamp\":1797477202,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"突然急用钱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "急用钱 周转故事: {\"code\":400,\"request_id\":\"235c80f7-e224-4e6c-bd77-53e70e28d08b\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:23\",\"time_stamp\":1797477203,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"急用钱 周转故事\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "贷款",
+          "notes": [],
+          "collectionErrors": [
+            "贷款: {\"code\":400,\"request_id\":\"d25a29bb-4b0f-4854-ac3f-957ba5e90c5e\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:23\",\"time_stamp\":1797477203,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"贷款\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "贷款 真实需求: {\"code\":400,\"request_id\":\"ef1c71f2-e6cf-4129-854e-48ea1f85684f\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:29\",\"time_stamp\":1797477209,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"贷款 真实需求\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "装修贷款 周转: {\"code\":400,\"request_id\":\"409514a7-03ce-4392-90b8-1d4fe6845bb0\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:33\",\"time_stamp\":1797477213,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"装修贷款 周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "家庭应急 贷款: {\"code\":400,\"request_id\":\"5ff12d27-9f3f-420b-9136-722167114b75\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:34\",\"time_stamp\":1797477214,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"家庭应急 贷款\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "资金周转",
+          "notes": [],
+          "collectionErrors": [
+            "资金周转: {\"code\":400,\"request_id\":\"88333c77-1d5b-4959-bb64-020b6aa9c8bd\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:39\",\"time_stamp\":1797477219,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"资金周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "生意资金周转: {\"code\":400,\"request_id\":\"61690b33-f2fe-408a-8daf-2f5ccd394aba\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:43\",\"time_stamp\":1797477223,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"生意资金周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "进货资金周转: {\"code\":400,\"request_id\":\"0346856d-0a53-400c-bccb-19d420106181\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:43\",\"time_stamp\":1797477223,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"进货资金周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "临时资金周转: {\"code\":400,\"request_id\":\"f99d137a-5155-4e9f-9b40-d537d5edfea8\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:44\",\"time_stamp\":1797477224,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"临时资金周转\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "借钱哪个平台更靠谱",
+          "notes": [
+            {
+              "id": "6b1e8019000000000901bacc",
+              "keyword": "借钱哪个平台更靠谱",
+              "title": "工行真的👍靠谱",
+              "body": "#贷款  #科普  #分享",
+              "fullContent": "#贷款  #科普  #分享",
+              "author": "小南瓜",
+              "authorId": "6b0fc8d7000000000c02c800",
+              "publishedAt": "2026-12-13T11:23:05.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b1e8019000000000901bacc?xsec_token=YBisFh5CLqE38SLOk6FN9BCRY5jmOqz76aMLSSbF5n8iA%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 6,
+              "shares": 1,
+              "views": 0,
+              "ces": 29,
+              "engagement": 29,
+              "interactionRate": null,
+              "score": 80,
+              "cover": "/note-covers/6b1e8019000000000901bacc.jpg",
+              "xsecToken": "YBisFh5CLqE38SLOk6FN9BCRY5jmOqz76aMLSSbF5n8iA=",
+              "editorialScore": 3
+            }
+          ],
+          "collectionErrors": [
+            "借钱哪个平台更靠谱: {\"code\":400,\"request_id\":\"607a9398-e683-4464-8779-9d80cae4b29f\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:45\",\"time_stamp\":1797477225,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借钱哪个平台更靠谱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "借款平台 正规: {\"code\":400,\"request_id\":\"d36527ef-7d9a-45f9-9dd6-67b808d99676\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:48\",\"time_stamp\":1797477228,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"借款平台 正规\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}",
+            "急用钱 哪个平台靠谱: {\"code\":400,\"request_id\":\"800cdc5b-3391-41c3-a724-d710c84fdd63\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-16 19:13:48\",\"time_stamp\":1797477228,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"急用钱 哪个平台靠谱\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        }
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      }
+    },
+    {
       "id": "cacfedf5-e95b-4b69-a7c5-f7e601ade60f",
       "collectedAt": "2026-12-15T04:03:49.578Z",
       "status": "complete",
@@ -8846,6 +9121,371 @@
   ],
   "drafts": [
     {
+      "id": "23f2ad45-23b5-47f9-90c5-dcab63a0d32e",
+      "createdAt": "2026-12-17T03:13:50.222Z",
+      "keyword": "资金周转",
+      "title": "资金周转不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "857da958-3dae-4d3b-bb1c-9dd84efea6e0",
+      "createdAt": "2026-12-17T03:13:50.213Z",
+      "keyword": "缺钱",
+      "title": "缺钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "948d43a9-07d7-4734-8d71-a979d9892ffd",
+      "createdAt": "2026-12-17T03:13:50.205Z",
+      "keyword": "贷款",
+      "title": "贷款不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "78a84368-9b7b-46c1-af80-34255a523971",
+      "createdAt": "2026-12-17T03:13:50.197Z",
+      "keyword": "借钱",
+      "title": "借钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "09630554-5dd8-4f99-b763-212ee654c2cd",
+      "createdAt": "2026-12-17T03:13:50.188Z",
+      "keyword": "急用钱",
+      "title": "急用钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 6,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 5
+          },
+          {
+            "name": "人情成本",
+            "count": 2
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "急用钱",
+            "count": 9
+          },
+          {
+            "word": "贷款",
+            "count": 5
+          },
+          {
+            "word": "周转",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 3
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 6 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
       "id": "f27d9260-9e5b-4655-a370-debf759df412",
       "createdAt": "2026-12-15T04:03:49.647Z",
       "keyword": "资金周转",
@@ -14995,371 +15635,6 @@
           }
         ],
         "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "1f9f4b2f-d0ab-439e-8faa-caa4afb73dee",
-      "createdAt": "2026-11-20T02:31:49.986Z",
-      "keyword": "资金周转",
-      "title": "资金周转不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 21,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 17
-          },
-          {
-            "name": "人情成本",
-            "count": 2
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 13
-          },
-          {
-            "word": "急用钱",
-            "count": 9
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 7
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 21 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "1df97497-816f-4e29-b511-6a68222207ed",
-      "createdAt": "2026-11-20T02:31:49.980Z",
-      "keyword": "缺钱",
-      "title": "缺钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 21,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 17
-          },
-          {
-            "name": "人情成本",
-            "count": 2
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 13
-          },
-          {
-            "word": "急用钱",
-            "count": 9
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 7
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 21 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "8048b677-673b-49fc-8ebd-281f41df8ac8",
-      "createdAt": "2026-11-20T02:31:49.972Z",
-      "keyword": "贷款",
-      "title": "贷款不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 21,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 17
-          },
-          {
-            "name": "人情成本",
-            "count": 2
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 13
-          },
-          {
-            "word": "急用钱",
-            "count": 9
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 7
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 21 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "7eceb36c-4c90-4bae-8474-af5087e51d2c",
-      "createdAt": "2026-11-20T02:31:49.963Z",
-      "keyword": "借钱",
-      "title": "借钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 21,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 17
-          },
-          {
-            "name": "人情成本",
-            "count": 2
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 13
-          },
-          {
-            "word": "急用钱",
-            "count": 9
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 7
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 21 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "2e5142c7-77e9-4700-9234-6273078477f2",
-      "createdAt": "2026-11-20T02:31:49.954Z",
-      "keyword": "急用钱",
-      "title": "急用钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 21,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 17
-          },
-          {
-            "name": "人情成本",
-            "count": 2
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 13
-          },
-          {
-            "word": "急用钱",
-            "count": 9
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 7
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 21 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
       },
       "score": {
         "image": 3,
