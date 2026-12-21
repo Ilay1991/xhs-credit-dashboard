@@ -1,6 +1,399 @@
 {
   "runs": [
     {
+      "id": "3d594926-2f59-4bfb-8414-5ed7c3f52463",
+      "collectedAt": "2026-12-21T03:21:38.894Z",
+      "status": "complete",
+      "groups": [
+        {
+          "keyword": "借呗",
+          "notes": [
+            {
+              "id": "6b229471000000001203f5aa",
+              "keyword": "借呗",
+              "title": "用借呗应急周转请了护工，刚开始还怕人笑话",
+              "body": "我婆婆前阵子把腰摔伤了，出院后我俩没时间照护，得请个护工，一问得先预付一个月工资要大几千，家里的钱婆婆住院时花的差不多了",
+              "fullContent": "我婆婆前阵子把腰摔伤了，出院后我俩没时间照护，得请个护工，一问得先预付一个月工资要大几千，家里的钱婆婆住院时花的差不多了",
+              "author": "是多多宝宝呀",
+              "authorId": "5718336faed75815d5089735",
+              "publishedAt": "2026-12-16T23:49:00.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b229471000000001203f5aa?xsec_token=YBVONv-6SleHOZ8mmux2ugZZb_fNEkq2K3VwZGqqbJrqo%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 15,
+              "favorites": 4,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 19,
+              "engagement": 19,
+              "interactionRate": null,
+              "score": 79,
+              "cover": "/note-covers/6b229471000000001203f5aa.jpg",
+              "xsecToken": "YBVONv-6SleHOZ8mmux2ugZZb_fNEkq2K3VwZGqqbJrqo=",
+              "editorialScore": 21
+            },
+            {
+              "id": "6b229396000000002901080d",
+              "keyword": "借呗",
+              "title": "临时被通知搬家，借钱应急周转付房租",
+              "body": "房东突然说房子打算卖了，我就重新找了个房，押一付三加上搬家费得一万多，就算加上房东退的押金还差一些，就用借呗凑上了，搬家",
+              "fullContent": "房东突然说房子打算卖了，我就重新找了个房，押一付三加上搬家费得一万多，就算加上房东退的押金还差一些，就用借呗凑上了，搬家",
+              "author": "一只小瑜🐟",
+              "authorId": "6440c20f000000001400fabf",
+              "publishedAt": "2026-12-16T23:30:11.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b229396000000002901080d?xsec_token=YBVONv-6SleHOZ8mmux2ugZbTylZkZJ5-jDIGfprow6dc%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 3,
+              "favorites": 1,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 4,
+              "engagement": 4,
+              "interactionRate": null,
+              "score": 74,
+              "cover": "/note-covers/6b229396000000002901080d.jpg",
+              "xsecToken": "YBVONv-6SleHOZ8mmux2ugZbTylZkZJ5-jDIGfprow6dc=",
+              "editorialScore": 21
+            }
+          ],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "京东金条",
+          "notes": [],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "微众银行",
+          "notes": [
+            {
+              "id": "6b23e1a900000000040197b1",
+              "keyword": "微众银行",
+              "title": "微粒贷怎么才能打折本金还款#不懂就问有问必答 #万能的小红书",
+              "body": "微粒贷怎么才能打折本金还款#不懂就问有问必答  #万能的小红书",
+              "fullContent": "微粒贷怎么才能打折本金还款#不懂就问有问必答  #万能的小红书",
+              "author": "铭慕娇の",
+              "authorId": "5dd507160000000001009f2d",
+              "publishedAt": "2026-12-17T13:20:41.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b23e1a900000000040197b1?xsec_token=YB2Mcd7AhmIOUnSr4BgPcLg2GqCyFKr07ZwgdIqDhdGOA%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 21,
+              "favorites": 24,
+              "comments": 90,
+              "shares": 0,
+              "views": 0,
+              "ces": 405,
+              "engagement": 405,
+              "interactionRate": null,
+              "score": 88,
+              "cover": "/note-covers/6b23e1a900000000040197b1.jpg",
+              "xsecToken": "YB2Mcd7AhmIOUnSr4BgPcLg2GqCyFKr07ZwgdIqDhdGOA=",
+              "editorialScore": 2
+            }
+          ],
+          "collectionErrors": [
+            "微粒贷 申请: {\"code\":400,\"request_id\":\"cdb6c813-ce2b-4d89-9986-3a47066ccda3\",\"message\":\"Request failed. Please retry. Check the docs below to verify your parameters, test with the default demo parameters, and send the response JSON to support. You won't be charged for this request.\",\"message_zh\":\"请求失败，请重试。请查看下方文档核对参数，使用默认演示参数测试，并将响应 JSON 提交给支持团队。本次请求不会被扣费。\",\"docs\":\"https://api.tikhub.io/#/Xiaohongshu-App-V2-API/search_notes_api_v1_xiaohongshu_app_v2_search_notes_get\",\"support\":\"Discord: https://discord.gg/aMEAS8Xsvz\",\"time\":\"2026-12-20 19:18:54\",\"time_stamp\":1797823134,\"time_zone\":\"America/Los_Angeles\",\"router\":\"/api/v1/xiaohongshu/app_v2/search_notes\",\"params\":{\"keyword\":\"微粒贷 申请\",\"page\":\"1\",\"sort_type\":\"popularity_descending\",\"note_type\":\"普通笔记\",\"time_filter\":\"一周内\",\"source\":\"explore_feed\",\"ai_mode\":\"0\"},\"headers\":{}}"
+          ]
+        },
+        {
+          "keyword": "借钱",
+          "notes": [
+            {
+              "id": "6b23ff3b0000000026010e19",
+              "keyword": "借钱",
+              "title": "表姐见我上网借钱应急周转，问我是不是缺钱",
+              "body": "跟表姐吃饭时，她正巧看见我在查借呗账单，有点担心，旁敲侧击问我最近是不是缺钱，我说家里装修超预算了，既不想停工更不想装修",
+              "fullContent": "跟表姐吃饭时，她正巧看见我在查借呗账单，有点担心，旁敲侧击问我最近是不是缺钱，我说家里装修超预算了，既不想停工更不想装修",
+              "author": "苏然",
+              "authorId": "6979b93400000000210273a2",
+              "publishedAt": "2026-12-17T23:30:12.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b23ff3b0000000026010e19?xsec_token=YBefmnqphkZxYeYmCMckdSrsTz7nCH-2CH4FqkwVYAFmk%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 1,
+              "engagement": 1,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b23ff3b0000000026010e19.jpg",
+              "xsecToken": "YBefmnqphkZxYeYmCMckdSrsTz7nCH-2CH4FqkwVYAFmk=",
+              "editorialScore": 24
+            },
+            {
+              "id": "6b20de8c00000000040241f1",
+              "keyword": "借钱",
+              "title": "#资金周转 #个人借",
+              "body": "#资金周转  #个人借",
+              "fullContent": "#资金周转  #个人借",
+              "author": "Kriszc2",
+              "authorId": "63af24790000000026005284",
+              "publishedAt": "2026-12-15T06:30:36.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b20de8c00000000040241f1?xsec_token=YBwLL3evwJN__UrHHjXe2QZWNfZ4JW9L_aD25YWsh7MTs%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 38,
+              "favorites": 6,
+              "comments": 40,
+              "shares": 0,
+              "views": 0,
+              "ces": 204,
+              "engagement": 204,
+              "interactionRate": null,
+              "score": 86,
+              "cover": "/note-covers/6b20de8c00000000040241f1.jpg",
+              "xsecToken": "YBwLL3evwJN__UrHHjXe2QZWNfZ4JW9L_aD25YWsh7MTs=",
+              "editorialScore": 5
+            }
+          ],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "急用钱",
+          "notes": [
+            {
+              "id": "6b240104000000002501d58e",
+              "keyword": "急用钱",
+              "title": "姐夫上网借钱应急周转，我姐还笑他要面子",
+              "body": "姐夫吃饭被鱼刺卡了，一开始自己没处理好整严重了才去医院，结果要花不少钱，等不了发工资，他自己在借呗上借了一笔，我姐跟我说",
+              "fullContent": "姐夫吃饭被鱼刺卡了，一开始自己没处理好整严重了才去医院，结果要花不少钱，等不了发工资，他自己在借呗上借了一笔，我姐跟我说",
+              "author": "小甜糕.",
+              "authorId": "6852239a000000001b02355d",
+              "publishedAt": "2026-12-17T23:45:01.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b240104000000002501d58e?xsec_token=YB3Fp0n8PTbTcG7x3pVbaI90V3pnaZvLrw520mAl_fHIU%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 0,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 0,
+              "engagement": 0,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b240104000000002501d58e.jpg",
+              "xsecToken": "YB3Fp0n8PTbTcG7x3pVbaI90V3pnaZvLrw520mAl_fHIU=",
+              "editorialScore": 17
+            },
+            {
+              "id": "6b21f43e000000002a012c77",
+              "keyword": "急用钱",
+              "title": "急用钱啊#贷款 #急用钱 #周转",
+              "body": "急用钱啊#贷款  #急用钱  #周转",
+              "fullContent": "急用钱啊#贷款  #急用钱  #周转",
+              "author": "天涯",
+              "authorId": "6b17b5ea000000002d0087e9",
+              "publishedAt": "2026-12-16T02:15:26.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b21f43e000000002a012c77?xsec_token=YBburMU8JKyBQl3Wub-kwtN-oN6-pr6geJzBcffWFpFQQ%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 6,
+              "favorites": 0,
+              "comments": 5,
+              "shares": 0,
+              "views": 0,
+              "ces": 26,
+              "engagement": 26,
+              "interactionRate": null,
+              "score": 80,
+              "cover": "/note-covers/6b21f43e000000002a012c77.jpg",
+              "xsecToken": "YBburMU8JKyBQl3Wub-kwtN-oN6-pr6geJzBcffWFpFQQ=",
+              "editorialScore": 9
+            }
+          ],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "贷款",
+          "notes": [
+            {
+              "id": "6b2158ef0000000016008450",
+              "keyword": "贷款",
+              "title": "骑车摔了得动手术，上网借钱应急周转先治",
+              "body": "真没想到骑电动车摔一下，摔得挺严重，医生说要动个手术，得不少钱，可我手上活钱不多，急用钱也不想跟亲戚朋友开口，就在借呗借",
+              "fullContent": "真没想到骑电动车摔一下，摔得挺严重，医生说要动个手术，得不少钱，可我手上活钱不多，急用钱也不想跟亲戚朋友开口，就在借呗借",
+              "author": "萨摩耶耶",
+              "authorId": "6a8ad8710000000013032801",
+              "publishedAt": "2026-12-15T23:30:13.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b2158ef0000000016008450?xsec_token=YBJu3-s60JVkE_dQsNGQYjBS2KblPnLiL7nK5S9vfeBKw%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 1,
+              "engagement": 1,
+              "interactionRate": null,
+              "score": 70,
+              "cover": "/note-covers/6b2158ef0000000016008450.jpg",
+              "xsecToken": "YBJu3-s60JVkE_dQsNGQYjBS2KblPnLiL7nK5S9vfeBKw=",
+              "editorialScore": 17
+            },
+            {
+              "id": "6b1ff395000000000f02b1d3",
+              "keyword": "贷款",
+              "title": "装修分期知识科普",
+              "body": "今天科普下农行装修分期有哪些优势 1、无抵押免担保，纯信用贷款 2、信用额度高，单签最高100万 3、门槛低，只要杭州区",
+              "fullContent": "今天科普下农行装修分期有哪些优势 1、无抵押免担保，纯信用贷款 2、信用额度高，单签最高100万 3、门槛低，只要杭州区",
+              "author": "杭州乐遇",
+              "authorId": "6607f333000000000600ced4",
+              "publishedAt": "2026-12-14T13:48:05.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b1ff395000000000f02b1d3?xsec_token=YBeiEk_o0lPzloRU-_eGvaUwkD759Zk90uJuhrQqbRpv8%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 4,
+              "favorites": 0,
+              "comments": 1,
+              "shares": 0,
+              "views": 0,
+              "ces": 8,
+              "engagement": 8,
+              "interactionRate": null,
+              "score": 76,
+              "cover": "/note-covers/6b1ff395000000000f02b1d3.jpg",
+              "xsecToken": "YBeiEk_o0lPzloRU-_eGvaUwkD759Zk90uJuhrQqbRpv8=",
+              "editorialScore": 15
+            }
+          ],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "资金周转",
+          "notes": [
+            {
+              "id": "6b209f19000000000d0317c3",
+              "keyword": "资金周转",
+              "title": "做农产品采购资金周转也是一门生意",
+              "body": "有时候不是没有订单，也不是找不到货源，而是采购资金占用太大，想扩大采购规模却受到限制。 我们面向符合合作条件的农产品采购",
+              "fullContent": "有时候不是没有订单，也不是找不到货源，而是采购资金占用太大，想扩大采购规模却受到限制。 我们面向符合合作条件的农产品采购",
+              "author": "新农圈农业资源",
+              "authorId": "6a86bf630000000013002801",
+              "publishedAt": "2026-12-15T01:59:54.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b209f19000000000d0317c3?xsec_token=YBwLL3evwJN__UrHHjXe2QZegVKSFNSyC6zYxLNA14Emc%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 1,
+              "favorites": 0,
+              "comments": 2,
+              "shares": 0,
+              "views": 0,
+              "ces": 9,
+              "engagement": 9,
+              "interactionRate": null,
+              "score": 77,
+              "cover": "/note-covers/6b209f19000000000d0317c3.jpg",
+              "xsecToken": "YBwLL3evwJN__UrHHjXe2QZegVKSFNSyC6zYxLNA14Emc=",
+              "editorialScore": 18
+            },
+            {
+              "id": "6b22b17b000000000e00205c",
+              "keyword": "资金周转",
+              "title": "同学用借呗应急周转换玻璃，日子过得挺明白",
+              "body": "之前我一直以为网上借钱的人，花钱都大手大脚，上次见老同学，她说她也用借呗，我说你平时挺会过的，啥事都喜欢提前安排，咋也借",
+              "fullContent": "之前我一直以为网上借钱的人，花钱都大手大脚，上次见老同学，她说她也用借呗，我说你平时挺会过的，啥事都喜欢提前安排，咋也借",
+              "author": "土豆丝",
+              "authorId": "5c22f07100000000060374ce",
+              "publishedAt": "2026-12-16T23:00:24.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b22b17b000000000e00205c?xsec_token=YBCYJfzVEYq5enMiUWiVGBLol9NNlx3a2GsFFCTaFFUPc%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 17,
+              "favorites": 16,
+              "comments": 0,
+              "shares": 0,
+              "views": 0,
+              "ces": 33,
+              "engagement": 33,
+              "interactionRate": null,
+              "score": 81,
+              "cover": "/note-covers/6b22b17b000000000e00205c.jpg",
+              "xsecToken": "YBCYJfzVEYq5enMiUWiVGBLol9NNlx3a2GsFFCTaFFUPc=",
+              "editorialScore": 14
+            }
+          ],
+          "collectionErrors": []
+        },
+        {
+          "keyword": "借钱哪个平台更靠谱",
+          "notes": [
+            {
+              "id": "6b223ca8000000001201c1e6",
+              "keyword": "借钱哪个平台更靠谱",
+              "title": "#微信 #禾呗 #借款 #年利率 #单利  这个",
+              "body": "#微信 #禾呗 #借款 #年利率 #单利  这个靠谱嘛？？？偶然刷到的",
+              "fullContent": "#微信 #禾呗 #借款 #年利率 #单利  这个靠谱嘛？？？偶然刷到的",
+              "author": "？！",
+              "authorId": "6b2117d5000000002d0082f8",
+              "publishedAt": "2026-12-16T07:24:24.000Z",
+              "url": "https://www.xiaohongshu.com/explore/6b223ca8000000001201c1e6?xsec_token=YBc4uSrZh4lUMFZG1aGo7AkwediOz5eLu2z4KrYttAWMs%3D&xsec_source=pc_search",
+              "type": "图文",
+              "likes": 3,
+              "favorites": 0,
+              "comments": 16,
+              "shares": 0,
+              "views": 0,
+              "ces": 67,
+              "engagement": 67,
+              "interactionRate": null,
+              "score": 83,
+              "cover": "/note-covers/6b223ca8000000001201c1e6.jpg",
+              "xsecToken": "YBc4uSrZh4lUMFZG1aGo7AkwediOz5eLu2z4KrYttAWMs=",
+              "editorialScore": 5
+            }
+          ],
+          "collectionErrors": []
+        }
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      }
+    },
+    {
       "id": "f24dbd57-692d-4e4c-a896-fefb34cc3bf7",
       "collectedAt": "2026-12-17T03:13:50.172Z",
       "status": "complete",
@@ -9121,6 +9514,391 @@
   ],
   "drafts": [
     {
+      "id": "9f7fd6d5-5ca9-45fe-b2f2-597fc535d462",
+      "createdAt": "2026-12-21T03:21:38.969Z",
+      "keyword": "资金周转",
+      "title": "资金周转不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "临时要补一笔家庭开支，工资到账还要等几天，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "042222da-9602-4cc1-87be-7c1e4a55d09b",
+      "createdAt": "2026-12-21T03:21:38.957Z",
+      "keyword": "缺钱",
+      "title": "缺钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "临时要补一笔家庭开支，工资到账还要等几天，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "f3867a2f-a1a1-4fd4-a1b4-7d79222ad806",
+      "createdAt": "2026-12-21T03:21:38.946Z",
+      "keyword": "贷款",
+      "title": "贷款不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "临时要补一笔家庭开支，工资到账还要等几天，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "737a87e2-cb1e-45c4-a195-f45ed609447d",
+      "createdAt": "2026-12-21T03:21:38.927Z",
+      "keyword": "借钱",
+      "title": "借钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "临时要补一笔家庭开支，工资到账还要等几天，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
+      "id": "be64dcf3-d78a-4d0d-b20d-bd9d4a9815f7",
+      "createdAt": "2026-12-21T03:21:38.908Z",
+      "keyword": "急用钱",
+      "title": "急用钱不求人，周转先看额度💡",
+      "coverText": "急用钱，先把周转空间留出来",
+      "body": "临时要补一笔家庭开支，工资到账还要等几天，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
+      "tags": [
+        "#度小满",
+        "#急用钱",
+        "#缺钱",
+        "#资金周转",
+        "#理性借贷"
+      ],
+      "analysis": {
+        "noteCount": 12,
+        "dominantHook": "场景痛点",
+        "hooks": [
+          {
+            "name": "场景痛点",
+            "count": 9
+          },
+          {
+            "name": "人情成本",
+            "count": 1
+          },
+          {
+            "name": "疑虑解答",
+            "count": 1
+          },
+          {
+            "name": "反常识",
+            "count": 0
+          }
+        ],
+        "keywords": [
+          {
+            "word": "周转",
+            "count": 11
+          },
+          {
+            "word": "急用钱",
+            "count": 5
+          },
+          {
+            "word": "借钱",
+            "count": 5
+          },
+          {
+            "word": "贷款",
+            "count": 3
+          },
+          {
+            "word": "额度",
+            "count": 1
+          },
+          {
+            "word": "靠谱",
+            "count": 1
+          }
+        ],
+        "summary": "本轮 12 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
+      },
+      "score": {
+        "image": 3,
+        "title": 3,
+        "hook": 2,
+        "sellingPoints": 1,
+        "total": 9
+      },
+      "compliance": {
+        "passed": false,
+        "errors": [
+          "正文少于170字"
+        ]
+      }
+    },
+    {
       "id": "23f2ad45-23b5-47f9-90c5-dcab63a0d32e",
       "createdAt": "2026-12-17T03:13:50.222Z",
       "keyword": "资金周转",
@@ -15270,371 +16048,6 @@
           }
         ],
         "summary": "本轮 19 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "84bf9159-08f0-450d-9b13-b8fd7af5d198",
-      "createdAt": "2026-11-20T02:33:47.019Z",
-      "keyword": "资金周转",
-      "title": "资金周转不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 23,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 18
-          },
-          {
-            "name": "人情成本",
-            "count": 1
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 16
-          },
-          {
-            "word": "急用钱",
-            "count": 11
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 6
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "46223c6f-e66d-4494-82e5-ca5ef961b559",
-      "createdAt": "2026-11-20T02:33:47.012Z",
-      "keyword": "缺钱",
-      "title": "缺钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 23,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 18
-          },
-          {
-            "name": "人情成本",
-            "count": 1
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 16
-          },
-          {
-            "word": "急用钱",
-            "count": 11
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 6
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "0fdfbe0e-68f7-4c04-b05e-67d7b989b431",
-      "createdAt": "2026-11-20T02:33:46.986Z",
-      "keyword": "贷款",
-      "title": "贷款不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 23,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 18
-          },
-          {
-            "name": "人情成本",
-            "count": 1
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 16
-          },
-          {
-            "word": "急用钱",
-            "count": 11
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 6
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "dcfbbdf6-330f-460a-a21d-5e698e42ecc8",
-      "createdAt": "2026-11-20T02:33:46.972Z",
-      "keyword": "借钱",
-      "title": "借钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 23,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 18
-          },
-          {
-            "name": "人情成本",
-            "count": 1
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 16
-          },
-          {
-            "word": "急用钱",
-            "count": 11
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 6
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
-      },
-      "score": {
-        "image": 3,
-        "title": 3,
-        "hook": 2,
-        "sellingPoints": 1,
-        "total": 9
-      },
-      "compliance": {
-        "passed": false,
-        "errors": [
-          "正文少于170字"
-        ]
-      }
-    },
-    {
-      "id": "eb297109-308d-4364-b930-809977f041a5",
-      "createdAt": "2026-11-20T02:33:46.959Z",
-      "keyword": "急用钱",
-      "title": "急用钱不求人，周转先看额度💡",
-      "coverText": "急用钱，先把周转空间留出来",
-      "body": "月底几笔支出撞到一起，不想四处开口求人，这种时候最怕临时缺钱又欠人情。后来我把重点放在额度和期限上：度小满最高可达20万，最长可分24期；额度不使用不收费，线上可申请。实际额度、期限和放款结果以审批为准，按自己的还款能力理性选择。",
-      "tags": [
-        "#度小满",
-        "#急用钱",
-        "#缺钱",
-        "#资金周转",
-        "#理性借贷"
-      ],
-      "analysis": {
-        "noteCount": 23,
-        "dominantHook": "场景痛点",
-        "hooks": [
-          {
-            "name": "场景痛点",
-            "count": 18
-          },
-          {
-            "name": "人情成本",
-            "count": 1
-          },
-          {
-            "name": "反常识",
-            "count": 0
-          },
-          {
-            "name": "疑虑解答",
-            "count": 0
-          }
-        ],
-        "keywords": [
-          {
-            "word": "周转",
-            "count": 16
-          },
-          {
-            "word": "急用钱",
-            "count": 11
-          },
-          {
-            "word": "借钱",
-            "count": 9
-          },
-          {
-            "word": "贷款",
-            "count": 6
-          },
-          {
-            "word": "靠谱",
-            "count": 1
-          }
-        ],
-        "summary": "本轮 23 篇笔记以场景痛点切入最集中，建议保留搜索意图，但更换叙事场景和句式。"
       },
       "score": {
         "image": 3,
